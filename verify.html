@@ -80,7 +80,7 @@
       <ul class="bullets">
         <li><b>١. البصمة:</b> نزّل الملف، وشغّل <span class="mono" style="display:inline">sha256sum ghars-1.2.4.apk</span>، وقارن الناتج بالبصمة اللي فوق. لو مختلف حرف واحد، الملف مش هو.</li>
         <li><b>٢. الوقت:</b> نزّل ملف <span class="mono" style="display:inline">.ots</span> اللي جنبه، وحطّه في نفس المجلد، وبعدين <span class="mono" style="display:inline">ots verify ghars-1.2.4.apk.ots</span>. الأداة مجانية ومفتوحة المصدر.</li>
-        <li><b>٣. الوسم:</b> <span class="mono" style="display:inline">git clone https://github.com/mohamed-elkashif/apps</span> وبعدين <span class="mono" style="display:inline">git tag -n99</span>، وهتلاقي وسم لكل إصدار برسالته.</li>
+        <li><b>٣. الوسم الموقّع:</b> <span class="mono" style="display:inline">git clone https://github.com/mohamed-elkashif/apps</span> وبعدين <span class="mono" style="display:inline">git tag -v ghars-1.2.4</span>. كل وسم موقّع بمفتاح GPG خاص بمحمد الكاشف، وبصمته <span class="mono" style="display:inline">91D5 124F FBEB 482A 6FC9 7D75 656C F710 52F6 A4C9</span>. المفتاح العام على حسابه في GitHub، وعشان كده الأوسمة كلها بتبان عليها علامة «Verified». لو التوقيع طلع «Good signature» يبقى الوسم سليم ومحدش غيّره.</li>
       </ul>
       <p style="margin:10px 0 0;font-size:13px;color:var(--muted)">ملفات البصمات كلها في مستودع البرامج: <span class="mono" style="display:inline">APK-SHA256SUMS.txt</span> و<span class="mono" style="display:inline">timestamps/</span>.</p>
     </div>
