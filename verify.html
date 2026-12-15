@@ -22,6 +22,16 @@
   .vtable .tag{font-size:10.5px}
   .dt{direction:rtl;font-family:inherit;color:var(--muted);font-size:10.5px}
   .scroll{overflow-x:auto}
+  @media(max-width:640px){
+    .vtable thead{display:none}
+    .vtable tr{display:block;padding:12px 0;border-bottom:1px dashed var(--line)}
+    .vtable tr:last-child{border-bottom:0}
+    .vtable td{display:block;border:0;padding:3px 0;font-size:13px}
+    .vtable td.mono{font-size:10px;line-height:1.7;margin-top:4px}
+    .vtable td:nth-child(3)::before{content:"البصمة: ";direction:rtl;font-family:inherit;font-size:10.5px;color:var(--muted)}
+    .vtable td:nth-child(4)::before{content:"الوسم: ";font-family:inherit;font-size:10.5px;color:var(--muted)}
+    .vtable td:nth-child(1) b{font-size:15px}
+  }
 </style>
 </head>
 <body class="">
