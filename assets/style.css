@@ -238,9 +238,9 @@ body.theme-pdf .foot{background:linear-gradient(160deg,#241E4A,#141026)}
 .card.rawaq,.phero.rawaq{position:relative}
 .rawaq-orn{position:absolute;top:0;right:0;bottom:0;left:0;display:block;z-index:0;pointer-events:none;border-radius:inherit;
   background-repeat:no-repeat;background-position:0 0;background-size:100% 100%;opacity:.62}
-@media (max-width:640px){.phero.rawaq .rawaq-orn{background-image:url("https://mohamed-elkashif.github.io/assets/identity/rawaq-panel-mobile.svg?v=6")}}
-.card.rawaq .rawaq-orn{background-image:url("https://mohamed-elkashif.github.io/assets/identity/rawaq-panel-card.svg?v=6")}
-.phero.rawaq .rawaq-orn{background-image:url("https://mohamed-elkashif.github.io/assets/identity/rawaq-panel-wide.svg?v=6");opacity:.58}
+.card.rawaq .rawaq-orn{background-image:url("https://mohamed-elkashif.github.io/assets/identity/rawaq-panel-card.svg?v=7")}
+.phero.rawaq .rawaq-orn{background-image:url("https://mohamed-elkashif.github.io/assets/identity/rawaq-panel-wide.svg?v=7");opacity:.58}
+@media (max-width:640px){.phero.rawaq .rawaq-orn{background-image:url("https://mohamed-elkashif.github.io/assets/identity/rawaq-panel-mobile.svg?v=7")}}
 @media (max-width:640px){.card.rawaq .rawaq-orn{background-image:none}}
 .phero.rawaq::before{display:none}
 .card.rawaq>*:not(.rawaq-orn),.phero.rawaq>*:not(.rawaq-orn){position:relative;z-index:1}
