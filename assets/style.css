@@ -236,11 +236,11 @@ body.theme-pdf .foot{background:linear-gradient(160deg,#241E4A,#141026)}
   box-shadow:0 1px 2px rgba(60,50,44,.08),0 18px 38px -26px rgba(60,50,44,.55);
 }
 .card.rawaq::after,.phero.rawaq::after{
-  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.9;
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.95;
   background-image:url("https://mohamed-elkashif.github.io/assets/identity/rawaq-ornament.svg");
   background-size:196px 196px;background-position:left top;background-repeat:repeat;
-  -webkit-mask-image:linear-gradient(to right,#000 0%,#000 34%,rgba(0,0,0,.45) 58%,transparent 72%);
-  mask-image:linear-gradient(to right,#000 0%,#000 34%,rgba(0,0,0,.45) 58%,transparent 72%);
+  -webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,1) 0%,rgba(0,0,0,1) 36%,rgba(0,0,0,.45) 60%,rgba(0,0,0,0) 74%);
+  mask-image:linear-gradient(90deg,rgba(0,0,0,1) 0%,rgba(0,0,0,1) 36%,rgba(0,0,0,.45) 60%,rgba(0,0,0,0) 74%);
 }
 .phero.rawaq::before{opacity:.05}
 .card.rawaq>*,.phero.rawaq>*{position:relative;z-index:1}
