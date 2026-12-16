@@ -238,6 +238,7 @@ body.theme-pdf .foot{background:linear-gradient(160deg,#241E4A,#141026)}
 .card.rawaq,.phero.rawaq{position:relative}
 .rawaq-orn{position:absolute;top:0;right:0;bottom:0;left:0;display:block;z-index:0;pointer-events:none;border-radius:inherit;
   background-repeat:no-repeat;background-position:0 0;background-size:100% 100%;opacity:.62}
+@media (max-width:640px){.phero.rawaq .rawaq-orn{background-image:url("https://mohamed-elkashif.github.io/assets/identity/rawaq-panel-mobile.svg?v=1")}}
 .card.rawaq .rawaq-orn{background-image:url("https://mohamed-elkashif.github.io/assets/identity/rawaq-panel-card.svg?v=3")}
 .phero.rawaq .rawaq-orn{background-image:url("https://mohamed-elkashif.github.io/assets/identity/rawaq-panel-wide.svg?v=3");opacity:.58}
 .phero.rawaq::before{opacity:.05}
