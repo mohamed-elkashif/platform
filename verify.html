@@ -50,7 +50,7 @@
     <div class="sechead">
       <span class="eyebrow">Verify</span>
       <h2>توثيق الإصدارات</h2>
-      <p>آخر تحديث: ١٥ ديسمبر ٢٠٢٦</p>
+      <p>آخر تحديث: ١٦ ديسمبر ٢٠٢٦</p>
     </div>
 
     <div class="panel">
@@ -72,14 +72,14 @@
         </tbody>
       </table>
       </div>
-      <p style="margin:12px 0 0;font-size:12.5px;color:var(--muted)">الأختام اتبعتت لـ٤ خوادم تقويم مستقلة (OpenTimestamps pools وEternity Wall وCatallaxy). التثبيت النهائي بيحصل لما بلوك بيتكوين يكمّل، وده بياخد ساعات، ومفيش حاجة محتاجة تتدفع.</p>
+      <p style="margin:12px 0 0;font-size:12.5px;color:var(--muted)">الأختام دي <b>مكتملة ومؤكدة على بيتكوين</b>: إصدارات ١٥ ديسمبر اتثبتت في البلوك 980319 (١٥ ديسمبر ٢٠٢٦، ١٠:٠٣ مساءً بتوقيت القاهرة)، والإصدارات الأقدم في البلوك 980096 (١٤ ديسمبر ٢٠٢٦). كل ختم اتبعت لـ٤ خوادم تقويم مستقلة، ومفيش حاجة في ده اتدفع فيها فلوس.</p>
     </div>
 
     <div class="panel" style="margin-top:16px">
       <h2>إزاي تتأكد بنفسك</h2>
       <ul class="bullets">
         <li><b>١. البصمة:</b> نزّل الملف، وشغّل <span class="mono" style="display:inline">sha256sum ghars-1.2.4.apk</span>، وقارن الناتج بالبصمة اللي فوق. لو مختلف حرف واحد، الملف مش هو.</li>
-        <li><b>٢. الوقت:</b> نزّل ملف <span class="mono" style="display:inline">.ots</span> اللي جنبه، وحطّه في نفس المجلد، وبعدين <span class="mono" style="display:inline">ots verify ghars-1.2.4.apk.ots</span>. الأداة مجانية ومفتوحة المصدر.</li>
+        <li><b>٢. الوقت:</b> نزّل ملف <span class="mono" style="display:inline">.ots</span> اللي جنبه وحطّه في نفس المجلد، وبعدين <span class="mono" style="display:inline">ots verify ghars-1.2.4.apk.ots</span>. الأداة مجانية ومفتوحة المصدر. عشان تتأكد من البلوك نفسه من غير ما تشغّل عقدة بيتكوين، هات البلوك من أي مستكشف عام وقارن الـmerkle root اللي في الختم باللي في البلوك.</li>
         <li><b>٣. الوسم الموقّع:</b> <span class="mono" style="display:inline">git clone https://github.com/mohamed-elkashif/apps</span> وبعدين <span class="mono" style="display:inline">git tag -v ghars-1.2.4</span>. كل وسم موقّع بمفتاح GPG خاص بمحمد الكاشف، وبصمته <span class="mono" style="display:inline">91D5 124F FBEB 482A 6FC9 7D75 656C F710 52F6 A4C9</span>. المفتاح العام على حسابه في GitHub، وعشان كده الأوسمة كلها بتبان عليها علامة «Verified». لو التوقيع طلع «Good signature» يبقى الوسم سليم ومحدش غيّره.</li>
       </ul>
       <p style="margin:10px 0 0;font-size:13px;color:var(--muted)">ملفات البصمات كلها في مستودع البرامج: <span class="mono" style="display:inline">APK-SHA256SUMS.txt</span> و<span class="mono" style="display:inline">timestamps/</span>.</p>
