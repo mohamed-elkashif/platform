@@ -236,11 +236,10 @@ body.theme-pdf .foot{background:linear-gradient(160deg,#241E4A,#141026)}
   box-shadow:0 1px 2px rgba(60,50,44,.08),0 18px 38px -26px rgba(60,50,44,.55);
 }
 .card.rawaq,.phero.rawaq{position:relative}
-.rawaq-orn{position:absolute;top:0;right:0;bottom:0;left:0;display:block;z-index:0;pointer-events:none;opacity:.55;border-radius:inherit;
-  background-image:url("https://mohamed-elkashif.github.io/assets/identity/rawaq-ornament.svg");
-  background-size:168px 168px;background-position:left top;background-repeat:repeat;
-  -webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,1) 0%,rgba(0,0,0,1) 30%,rgba(0,0,0,.45) 54%,rgba(0,0,0,0) 70%);
-  mask-image:linear-gradient(90deg,rgba(0,0,0,1) 0%,rgba(0,0,0,1) 30%,rgba(0,0,0,.45) 54%,rgba(0,0,0,0) 70%)}
+.rawaq-orn{position:absolute;top:0;right:0;bottom:0;left:0;display:block;z-index:0;pointer-events:none;border-radius:inherit;
+  background-image:linear-gradient(90deg,rgba(231,228,220,0) 0%,rgba(231,228,220,0) 28%,rgba(231,228,220,.55) 50%,rgba(231,228,220,.94) 66%,rgba(231,228,220,1) 78%),url("https://mohamed-elkashif.github.io/assets/identity/rawaq-ornament.svg");
+  background-size:100% 100%,168px 168px;background-position:0 0,left top;background-repeat:no-repeat,repeat;
+  opacity:.6}
 .phero.rawaq::before{opacity:.05}
 .card.rawaq>*:not(.rawaq-orn),.phero.rawaq>*:not(.rawaq-orn){position:relative;z-index:1}
 .card.rawaq::before{background:linear-gradient(90deg,#6E5B4E,#8C7A66)}
