@@ -23,12 +23,14 @@ body{background-color:#F3EFE2;background-image:
   box-shadow:0 2px 4px rgba(20,40,26,.18),0 30px 60px -34px rgba(20,40,26,.85),inset 0 1px 0 rgba(255,255,255,.10)}
 .card{
   background:linear-gradient(178deg, color-mix(in srgb, var(--c-tint,#FCFBF5) 34%, transparent), color-mix(in srgb, #1E3A1B 12%, transparent));
-  border-color:rgba(30,58,27,.14);
-  box-shadow:var(--g-hi),var(--g-sh);
+  border-color:rgba(30,58,27,.26);
+  color:#15230F;
+  box-shadow:var(--g-hi),0 1px 2px rgba(20,40,26,.07),0 22px 46px -28px rgba(20,40,26,.65);
   -webkit-backdrop-filter:saturate(190%) blur(var(--g-blur));backdrop-filter:saturate(190%) blur(var(--g-blur))}
 .stat,.panel,.mini,.about{
-  background:rgba(252,251,245,.36);
-  border-color:rgba(30,58,27,.14);
+  background:rgba(252,251,245,.42);
+  border-color:rgba(30,58,27,.24);
+  color:#15230F;
   box-shadow:var(--g-hi),var(--g-sh);
   -webkit-backdrop-filter:saturate(190%) blur(20px);backdrop-filter:saturate(190%) blur(20px)}
 .note{background:rgba(251,247,234,.52)}
